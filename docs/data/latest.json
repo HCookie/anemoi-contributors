@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-30T17:58:15.767397+00:00",
+  "generated_at": "2026-12-07T18:03:13.614126+00:00",
   "months": 6,
   "repos": {
     "anemoi": {
       "issues": {
-        "ECMWF": 42,
-        "Bots": 6,
+        "ECMWF": 41,
+        "Bots": 5,
         "Unknown": 1,
         "METNorway": 2
       },
       "pull_requests": {
-        "Unknown": 3,
         "ECMWF": 19,
+        "Unknown": 3,
         "Bots": 4,
         "CodeAgents": 1
       },
       "pull_requests_by_type": {
         "ci": {
-          "Unknown": 1,
-          "ECMWF": 3
+          "ECMWF": 3,
+          "Unknown": 1
         },
         "other": {
           "ECMWF": 1
         },
         "chore": {
-          "Unknown": 2,
           "Bots": 3,
           "ECMWF": 5,
+          "Unknown": 2,
           "CodeAgents": 1
         },
         "fix": {
@@ -56,15 +56,15 @@
     },
     "anemoi-core": {
       "issues": {
+        "ECMWF": 340,
+        "FMI": 2,
         "Unknown": 76,
-        "METNorway": 18,
-        "MeteoSwiss": 45,
-        "ECMWF": 338,
+        "METNorway": 17,
+        "MeteoSwiss": 43,
         "KNMI": 6,
-        "FMI": 1,
-        "Bots": 13,
-        "MeteoFrance": 12,
-        "RMI": 43,
+        "Bots": 12,
+        "MeteoFrance": 11,
+        "RMI": 42,
         "DMI": 6,
         "BSC": 1,
         "DWD": 8,
@@ -72,129 +72,133 @@
         "CodeAgents": 2,
         "NOAA": 3,
         "NVIDIA": 1,
-        "UKMO": 1,
         "UBC": 1,
         "LEGMC": 1
       },
       "pull_requests": {
-        "ECMWF": 174,
-        "Unknown": 49,
-        "Bots": 55,
-        "RMI": 21,
+        "ECMWF": 187,
+        "Unknown": 54,
+        "Bots": 57,
+        "DWD": 6,
+        "METNorway": 9,
+        "MeteoSwiss": 16,
+        "RMI": 20,
         "DMI": 2,
-        "METNorway": 10,
-        "MeteoSwiss": 15,
-        "DWD": 3,
         "CodeAgents": 5,
         "NOAA": 1,
         "MeteoFrance": 1,
         "KNMI": 1
       },
       "pull_requests_by_type": {
-        "fix": {
-          "ECMWF": 73,
-          "Unknown": 7,
-          "METNorway": 4,
-          "Bots": 16,
-          "RMI": 8,
-          "DWD": 2,
-          "MeteoSwiss": 7,
-          "MeteoFrance": 1,
-          "KNMI": 1,
-          "CodeAgents": 2
+        "docs": {
+          "ECMWF": 6,
+          "RMI": 1,
+          "Bots": 3,
+          "METNorway": 1,
+          "Unknown": 2,
+          "CodeAgents": 1
         },
         "feat": {
-          "ECMWF": 40,
-          "Unknown": 14,
-          "Bots": 19,
+          "ECMWF": 47,
+          "Bots": 22,
+          "Unknown": 16,
           "DMI": 1,
           "METNorway": 4,
           "MeteoSwiss": 4,
           "RMI": 3,
-          "DWD": 1,
+          "DWD": 2,
           "NOAA": 1,
           "CodeAgents": 2
         },
+        "perf": {
+          "ECMWF": 12,
+          "Unknown": 2,
+          "RMI": 2,
+          "Bots": 2,
+          "MeteoSwiss": 4
+        },
+        "fix": {
+          "ECMWF": 70,
+          "Bots": 15,
+          "METNorway": 3,
+          "MeteoSwiss": 7,
+          "Unknown": 7,
+          "RMI": 7,
+          "DWD": 2,
+          "MeteoFrance": 1,
+          "KNMI": 1,
+          "CodeAgents": 2
+        },
         "chore": {
-          "Unknown": 15,
-          "ECMWF": 13,
-          "Bots": 8,
+          "ECMWF": 15,
+          "Unknown": 16,
+          "Bots": 7,
           "RMI": 2
         },
+        "refactor": {
+          "ECMWF": 6,
+          "RMI": 3,
+          "Bots": 4,
+          "DWD": 1,
+          "MeteoSwiss": 1
+        },
         "ci": {
-          "Unknown": 6,
-          "ECMWF": 16,
-          "Bots": 2
+          "ECMWF": 17,
+          "Unknown": 7,
+          "Bots": 2,
+          "DWD": 1
         },
         "other": {
           "ECMWF": 7,
-          "Unknown": 1,
           "DMI": 1,
+          "Unknown": 1,
           "METNorway": 1,
           "RMI": 2
         },
         "test": {
-          "Unknown": 3,
           "ECMWF": 7,
+          "Unknown": 3,
           "Bots": 2
-        },
-        "refactor": {
-          "RMI": 3,
-          "Bots": 3,
-          "ECMWF": 4
-        },
-        "docs": {
-          "Bots": 3,
-          "RMI": 1,
-          "METNorway": 1,
-          "Unknown": 2,
-          "ECMWF": 5,
-          "CodeAgents": 1
-        },
-        "perf": {
-          "ECMWF": 9,
-          "RMI": 2,
-          "Unknown": 1,
-          "Bots": 2,
-          "MeteoSwiss": 4
         }
       },
       "total_reviews": {
-        "ECMWF": 807,
-        "DWD": 43,
+        "ECMWF": 873,
+        "FMI": 4,
+        "Unknown": 51,
+        "CodeAgents": 20,
+        "DWD": 46,
         "MeteoSwiss": 39,
-        "METNorway": 38,
-        "Unknown": 45,
+        "METNorway": 37,
         "MeteoFrance": 13,
         "KNMI": 2,
         "RMI": 28,
-        "CodeAgents": 19,
         "GeoSphere": 1,
         "DMI": 2
       },
       "unique_reviews": {
-        "ECMWF": 330,
+        "ECMWF": 357,
+        "FMI": 1,
+        "Unknown": 18,
+        "CodeAgents": 19,
         "DWD": 15,
-        "MeteoSwiss": 15,
-        "METNorway": 18,
-        "Unknown": 15,
+        "MeteoSwiss": 14,
+        "METNorway": 17,
         "MeteoFrance": 8,
         "KNMI": 2,
         "RMI": 13,
-        "CodeAgents": 18,
         "GeoSphere": 1,
         "DMI": 1
       }
     },
     "anemoi-datasets": {
       "issues": {
-        "ECMWF": 101,
-        "Unknown": 34,
-        "METNorway": 3,
+        "ECMWF": 99,
+        "Unknown": 36,
+        "METNorway": 1,
         "MeteoFrance": 6,
-        "UKMO": 14,
+        "UKMO": 13,
         "MeteoSwiss": 17,
-        "Bots": 34,
+        "Bots": 33,
         "DWD": 4,
         "BSC": 6,
         "RMI": 9,
@@ -205,45 +209,43 @@
         "Other": 1
       },
       "pull_requests": {
-        "Unknown": 32,
-        "ECMWF": 61,
+        "ECMWF": 57,
+        "Unknown": 31,
         "MeteoSwiss": 8,
-        "Bots": 27,
+        "Bots": 25,
         "BSC": 2,
         "DWD": 1,
         "RMI": 1,
         "UKMO": 3,
-        "CodeAgents": 3,
-        "METNorway": 1
+        "CodeAgents": 3
       },
       "pull_requests_by_type": {
+        "fix": {
+          "ECMWF": 14,
+          "Bots": 5,
+          "BSC": 2,
+          "MeteoSwiss": 2,
+          "Unknown": 6,
+          "UKMO": 2
+        },
         "chore": {
-          "Unknown": 15,
+          "Unknown": 16,
           "ECMWF": 6,
           "Bots": 14
         },
         "ci": {
-          "Unknown": 6,
           "ECMWF": 6,
+          "Unknown": 6,
           "Bots": 1
         },
         "other": {
           "ECMWF": 2
         },
-        "fix": {
-          "ECMWF": 15,
-          "BSC": 2,
-          "Bots": 5,
-          "MeteoSwiss": 2,
-          "Unknown": 6,
-          "UKMO": 2,
-          "METNorway": 1
-        },
         "feat": {
           "MeteoSwiss": 4,
-          "Unknown": 5,
-          "Bots": 6,
-          "ECMWF": 30,
+          "Bots": 4,
+          "ECMWF": 27,
+          "Unknown": 3,
           "DWD": 1,
           "RMI": 1,
           "CodeAgents": 2,
@@ -263,23 +265,23 @@
         }
       },
       "total_reviews": {
-        "Unknown": 14,
-        "ECMWF": 169,
+        "ECMWF": 150,
+        "Unknown": 15,
         "DWD": 8,
         "MeteoFrance": 1,
         "CodeAgents": 5,
-        "MeteoSwiss": 10,
+        "MeteoSwiss": 12,
         "BSC": 2,
         "RMI": 1,
         "UKMO": 5
       },
       "unique_reviews": {
+        "ECMWF": 106,
         "Unknown": 11,
-        "ECMWF": 113,
         "DWD": 6,
         "MeteoFrance": 1,
         "CodeAgents": 4,
-        "MeteoSwiss": 7,
+        "MeteoSwiss": 9,
         "BSC": 2,
         "RMI": 1,
         "UKMO": 2
@@ -287,22 +289,22 @@
     },
     "anemoi-inference": {
       "issues": {
-        "ECMWF": 101,
+        "ECMWF": 105,
+        "MeteoSwiss": 10,
+        "NOAA": 3,
         "Unknown": 34,
-        "MeteoSwiss": 8,
         "Bots": 28,
         "RMI": 9,
         "BSC": 2,
-        "NOAA": 2,
         "BoM": 1,
         "LEGMC": 1,
         "UKMO": 2
       },
       "pull_requests": {
         "Unknown": 39,
-        "ECMWF": 73,
+        "ECMWF": 72,
         "MeteoSwiss": 4,
-        "Bots": 29,
+        "Bots": 28,
         "RMI": 4,
         "BSC": 1,
         "CodeAgents": 1
@@ -314,14 +316,14 @@
           "Bots": 10
         },
         "ci": {
-          "Unknown": 6,
-          "ECMWF": 10
+          "ECMWF": 10,
+          "Unknown": 6
         },
         "feat": {
           "MeteoSwiss": 3,
-          "Unknown": 10,
           "Bots": 10,
           "ECMWF": 21,
+          "Unknown": 10,
           "RMI": 2,
           "CodeAgents": 1
         },
@@ -329,15 +331,15 @@
           "ECMWF": 2
         },
         "fix": {
-          "ECMWF": 24,
+          "ECMWF": 23,
           "Unknown": 4,
           "BSC": 1,
           "RMI": 1,
-          "Bots": 5
+          "Bots": 4
         },
         "test": {
-          "ECMWF": 2,
           "RMI": 1,
+          "ECMWF": 2,
           "Unknown": 2,
           "Bots": 1,
           "MeteoSwiss": 1
@@ -374,34 +376,40 @@
     },
     "anemoi-transform": {
       "issues": {
-        "ECMWF": 42,
-        "Unknown": 13,
+        "Unknown": 15,
+        "ECMWF": 44,
+        "UKMO": 2,
         "MeteoFrance": 4,
-        "Bots": 28,
+        "Bots": 27,
         "MeteoSwiss": 4,
         "BSC": 2,
         "METNorway": 2,
-        "CodeAgents": 1,
-        "UKMO": 1
+        "CodeAgents": 1
       },
       "pull_requests": {
-        "Unknown": 22,
-        "ECMWF": 29,
+        "Unknown": 23,
         "Bots": 13,
+        "UKMO": 2,
+        "ECMWF": 30,
         "MeteoSwiss": 2,
         "METNorway": 1,
-        "CodeAgents": 2,
-        "UKMO": 1
+        "CodeAgents": 2
       },
       "pull_requests_by_type": {
         "chore": {
-          "Unknown": 14,
+          "Unknown": 15,
           "ECMWF": 7,
-          "Bots": 9
+          "Bots": 8
+        },
+        "fix": {
+          "Bots": 1,
+          "UKMO": 1,
+          "ECMWF": 4,
+          "CodeAgents": 1
         },
         "ci": {
-          "Unknown": 6,
           "ECMWF": 6,
+          "Unknown": 6,
           "Bots": 1
         },
         "other": {
@@ -409,7 +417,7 @@
           "UKMO": 1
         },
         "feat": {
-          "ECMWF": 13,
+          "ECMWF": 12,
           "Bots": 3,
           "MeteoSwiss": 2,
           "CodeAgents": 1,
@@ -418,20 +426,18 @@
         "perf": {
           "Unknown": 1,
           "METNorway": 1
-        },
-        "fix": {
-          "CodeAgents": 1,
-          "ECMWF": 2
         }
       },
       "total_reviews": {
-        "ECMWF": 64,
+        "ECMWF": 62,
+        "UKMO": 1,
         "Unknown": 1,
         "METNorway": 4,
         "MeteoSwiss": 3
       },
       "unique_reviews": {
-        "ECMWF": 47,
+        "ECMWF": 46,
+        "UKMO": 1,
         "Unknown": 1,
         "METNorway": 2,
         "MeteoSwiss": 3
@@ -439,54 +445,54 @@
     },
     "anemoi-utils": {
       "issues": {
-        "Unknown": 15,
-        "ECMWF": 45,
-        "Bots": 16,
+        "Unknown": 17,
+        "ECMWF": 42,
+        "Bots": 14,
         "MeteoSwiss": 3,
         "MeteoFrance": 2,
         "RMI": 2,
         "UKMO": 2
       },
       "pull_requests": {
-        "Unknown": 23,
-        "ECMWF": 27,
-        "Bots": 15,
+        "ECMWF": 26,
+        "Unknown": 24,
+        "Bots": 13,
         "RMI": 1,
         "UKMO": 1
       },
       "pull_requests_by_type": {
+        "fix": {
+          "ECMWF": 2,
+          "Unknown": 1,
+          "RMI": 1
+        },
         "chore": {
-          "Unknown": 14,
+          "Unknown": 15,
           "ECMWF": 7,
-          "Bots": 13
+          "Bots": 11
         },
         "ci": {
-          "Unknown": 8,
           "ECMWF": 8,
+          "Unknown": 8,
           "Bots": 1
         },
         "other": {
           "ECMWF": 1
         },
         "feat": {
-          "ECMWF": 9,
+          "ECMWF": 8,
           "Bots": 1,
           "UKMO": 1
-        },
-        "fix": {
-          "Unknown": 1,
-          "RMI": 1,
-          "ECMWF": 2
         }
       },
       "total_reviews": {
-        "ECMWF": 61,
+        "ECMWF": 59,
         "MeteoSwiss": 1,
         "Unknown": 2,
         "MeteoFrance": 13
       },
       "unique_reviews": {
-        "ECMWF": 48,
+        "ECMWF": 46,
         "MeteoSwiss": 1,
         "Unknown": 2,
         "MeteoFrance": 1
